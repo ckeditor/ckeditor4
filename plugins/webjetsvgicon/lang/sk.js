@@ -1,0 +1,20 @@
+CKEDITOR.plugins.setLang('webjetsvgicon', 'sk', {
+    title: 'Vlastnosti SVG ikony',
+    buttonLabel: 'Vložiť SVG ikonu',
+    icons: 'Ikony',
+    advanced: 'Pokročilé',
+    iconGroup: 'Skupina ikon',
+    iconSearch: 'Hľadať ikony',
+    showAll: 'Zobraziť všetky',
+    iconSize: 'Veľkosť ikony',
+    iconColor: 'Farba ikony',
+    withTextEnd: 'Pridať rozostup pre text',
+    customClass: 'Vlastné CSS triedy',
+    defaultSize: 'Predvolená veľkosť',
+    defaultColor: 'Predvolená farba',
+    loadingIcons: 'Načítavam ikony...',
+    loadError: 'Chyba pri načítaní ikon',
+    noIconsFound: 'Nenašli sa žiadne ikony zodpovedajúce aktuálnym filtrom.',
+    noIconSelected: 'Pred pokračovaním prosím vyberte ikonu.',
+    deleteConfirm: 'Naozaj chcete vymazať túto ikonu?'
+});

@@ -140,11 +140,11 @@ a.cke_button.cke_button_expandable {
    i.e. currently writing in bold or when spell checking is enabled. */
 a.cke_button_on
 {
-	box-shadow: 0 1px 5px rgba(0,0,0,.6) inset, 0 1px 0 rgba(0,0,0,.2);
+	/*box-shadow: 0 1px 5px rgba(0,0,0,.6) inset, 0 1px 0 rgba(0,0,0,.2);*/
 
-	background: #b5b5b5;
-	background-image: linear-gradient(to bottom, #aaa, #cacaca);
-	filter: progid:DXImageTransform.Microsoft.gradient(gradientType=0, startColorstr='#aaaaaa', endColorstr='#cacaca');
+	background: #B2B8C8;
+	/*background-image: linear-gradient(to bottom, #aaa, #cacaca);
+	filter: progid:DXImageTransform.Microsoft.gradient(gradientType=0, startColorstr='#aaaaaa', endColorstr='#cacaca');*/
 }
 
 .cke_hc .cke_button_on,
@@ -179,7 +179,7 @@ a.cke_button_on:hover,
 a.cke_button_on:focus,
 a.cke_button_on:active
 {
-	box-shadow: 0 1px 6px rgba(0,0,0,.7) inset, 0 1px 0 rgba(0,0,0,.2);
+	/*box-shadow: 0 1px 6px rgba(0,0,0,.7) inset, 0 1px 0 rgba(0,0,0,.2);*/
 }
 
 a.cke_button_off:hover,
@@ -419,4 +419,136 @@ a.cke_toolbox_collapser
 	border: 0;
 	margin-top: 0;
 	margin-right: 2px;
+}
+
+/******* WEBJET ZMENY *******/
+.cke_top { background: #F3F3F6/*edeff1*/ !important; padding: 16px 8px 15px !important; border-bottom: 2px solid #F3F3F6 !important; }
+.cke_chrome { border: 0px none !important; }
+.cke_toolbar { border-right: 1px solid #edeff1 !important; }
+.cke_bottom { background: #F3F3F6 !important; }
+
+a.cke_button__components, a.cke_button__paste, a.cke_button__image, a.cke_button__inlinepublish { height: 44px; }
+a.cke_button__components span, a.cke_button__inlinepublish span { height: 44px; width: 40px; background-size: auto !important; }
+a.cke_button__htmlbox span { height: 44px; width: 40px; background-size: auto !important; }
+a.cke_button__paste span {
+	height: 44px; width: 40px; background-size: auto !important;
+	/*/components/_common/admin/inline/editor-paste.gif*/
+	background-image: url("data:image/gif;base64,R0lGODlhKAAoANUAAAAAAP///3BwcZubnJGRksrLze3v8evt78/R0+Xn6Nze39vd3tja29bY2dXX2MrMzZCRkdS9Ue7XbNbBYczMzL6+vnp6enNzc3JycnBwcG9vb21tbWxsbGpqamlpaWhoaP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAACAALAAAAAAoACgAAAb/QJBwSCwKFwOLZbAwOp/QIcNyqV4sjahWS8B4v5Ct2JgQZDIIxFmQGLtBCo38cJBrmm/oZs/fPwp9fXlFHIWGh4iGbxGMjR2PkJGSkI2NURESmZkenJ2en52amREOUJiiH6mqq6yqohKkpq8TtLW2t7WvsU+nr76/wLtOvcDFwaW8xsq/wkbEy8vNRc/QxtJE1NXHstrRyMPd3tzhxddD2ZoV6uvs7e3jvxUB8/T19vQV8L7y9/31FQwYgCvGj4JBCv7+BRwIrODBhPgWOjPGD+I9gAInErTYDyPDePMOihypMOM0iiFHqiz5cR/HixJPbnzJUmPDlCpF1pR5M0BOMpIRTWJDSTNoy1cVi3q0CdLnSn9Lp1WaGsEh0I4xizjYyrVrUppR3Xx9GXaMu7NnJQYBADs=") !important;
+	background-position: 0px 0px !important;}
+span.cke_toolbar span.cke_toolgroup span.cke_button_icon.cke_button__paste_icon {
+	/*/components/_common/admin/inline/editor-paste.gif*/
+	background: url("data:image/gif;base64,R0lGODlhKAAoANUAAAAAAP///3BwcZubnJGRksrLze3v8evt78/R0+Xn6Nze39vd3tja29bY2dXX2MrMzZCRkdS9Ue7XbNbBYczMzL6+vnp6enNzc3JycnBwcG9vb21tbWxsbGpqamlpaWhoaP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAACAALAAAAAAoACgAAAb/QJBwSCwKFwOLZbAwOp/QIcNyqV4sjahWS8B4v5Ct2JgQZDIIxFmQGLtBCo38cJBrmm/oZs/fPwp9fXlFHIWGh4iGbxGMjR2PkJGSkI2NURESmZkenJ2en52amREOUJiiH6mqq6yqohKkpq8TtLW2t7WvsU+nr76/wLtOvcDFwaW8xsq/wkbEy8vNRc/QxtJE1NXHstrRyMPd3tzhxddD2ZoV6uvs7e3jvxUB8/T19vQV8L7y9/31FQwYgCvGj4JBCv7+BRwIrODBhPgWOjPGD+I9gAInErTYDyPDePMOihypMOM0iiFHqiz5cR/HixJPbnzJUmPDlCpF1pR5M0BOMpIRTWJDSTNoy1cVi3q0CdLnSn9Lp1WaGsEh0I4xizjYyrVrUppR3Xx9GXaMu7NnJQYBADs=") no-repeat 0 0 !important;
+}
+a.cke_button__image span, .cke_hidpi span.cke_button__image_icon {
+	height: 44px; width: 40px; background-size: auto !important;
+	/*/components/_common/admin/inline/editor-image.gif*/
+	background-image: url("data:image/gif;base64,R0lGODlhKAAoAOYAAAAAAP///+3v8dXX2HjN7HnO7HrO7HzP7XvO7H3P7X7Q7X/Q7YDQ7YLR7oTS7obT74jT74vV74zV8JHX8JLX8Zja8p7c86Tf9Kvh9a7j9rHk9rLk9rTl97fm98Tr+cru+9Dw/NXy/djz/dz1/t/2/uH3/+L3/73p+Mft+snu+s/w+9n0/dv1/uP4/+D3/uP4/eP3/OT3+uT3+OT39+T29uT29OX18OX17+X17eX16+X06ub06Ob05+b05ebz4ubz4Ofy3efx2enuxeruw+rtwuvsuOvsuuvrsuzqrezrse3pqOzpqezpqu7nm+3ooO3oou3oo//MAP7NB/7NCP7OCf7OCv7ODP7ODf3PEv3PFPzQF/zQGPzQGfzRHfzRH+Pj4////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAGAALAAAAAAoACgAAAf/gGBgX4SFhoeIiYmCjF8Bj5CRkpOUkl8DjIMBLZydnp+goZ0Bl5mOoqipnqSYjZuqsKGspq+xoDNeM7KlrraeTUgtM1y6SEqrvIKnvpxJWjA4Qjg0VkfIrcq1zC9QVFFUTzKfs73MOjk43lFRUzk/PqPJmqIfHqFbXUPr+0RaWfHY5oWqAMEFKBo0dEzZJ0VHDRoAaYUCQYCABlE2nHij4uTGOHnLPlmomEAEKCZXYuwwwiOGlSXXJH4KYaAiAQsni7QIUgWeEZgRy3m6YLNiClFAsPTYFTAkpxUHihKQYIJZC3LZPmGQWrGDVawCOY1YwJUAAxafOGRABdaphrIViy94OlFxLVOZLUg0gEuggApOKBDYtPuxaa0OfCtSaAFCgVTCQbO2KPEgccUNDspCvgryFV3LliG3fRUBNGjCo1t4MG3abuoJrFtzNlyptm1LtG/rrtR5t2/ctH4LHz38d+/iu48jv618ee3mzilBjw68kaLr2BMFBDOgu/fv4MOLF5+pvPnz6NMzCgQAOw==") !important;
+	background-position: 0px 0px !important; }
+a.cke_button__smiley { clear: both; }
+
+span.cke_toolbar a.cke_button__webjetmediagallerybutton {
+	height: 44px; width: 40px;
+	/*/components/_common/admin/inline/editor-image.gif*/
+	background-image: url("data:image/gif;base64,R0lGODlhKAAoAOYAAAAAAP///+3v8dXX2HjN7HnO7HrO7HzP7XvO7H3P7X7Q7X/Q7YDQ7YLR7oTS7obT74jT74vV74zV8JHX8JLX8Zja8p7c86Tf9Kvh9a7j9rHk9rLk9rTl97fm98Tr+cru+9Dw/NXy/djz/dz1/t/2/uH3/+L3/73p+Mft+snu+s/w+9n0/dv1/uP4/+D3/uP4/eP3/OT3+uT3+OT39+T29uT29OX18OX17+X17eX16+X06ub06Ob05+b05ebz4ubz4Ofy3efx2enuxeruw+rtwuvsuOvsuuvrsuzqrezrse3pqOzpqezpqu7nm+3ooO3oou3oo//MAP7NB/7NCP7OCf7OCv7ODP7ODf3PEv3PFPzQF/zQGPzQGfzRHfzRH+Pj4////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAAGAALAAAAAAoACgAAAf/gGBgX4SFhoeIiYmCjF8Bj5CRkpOUkl8DjIMBLZydnp+goZ0Bl5mOoqipnqSYjZuqsKGspq+xoDNeM7KlrraeTUgtM1y6SEqrvIKnvpxJWjA4Qjg0VkfIrcq1zC9QVFFUTzKfs73MOjk43lFRUzk/PqPJmqIfHqFbXUPr+0RaWfHY5oWqAMEFKBo0dEzZJ0VHDRoAaYUCQYCABlE2nHij4uTGOHnLPlmomEAEKCZXYuwwwiOGlSXXJH4KYaAiAQsni7QIUgWeEZgRy3m6YLNiClFAsPTYFTAkpxUHihKQYIJZC3LZPmGQWrGDVawCOY1YwJUAAxafOGRABdaphrIViy94OlFxLVOZLUg0gEuggApOKBDYtPuxaa0OfCtSaAFCgVTCQbO2KPEgccUNDspCvgryFV3LliG3fRUBNGjCo1t4MG3abuoJrFtzNlyptm1LtG/rrtR5t2/ctH4LHz38d+/iu48jv618ee3mzilBjw68kaLr2BMFBDOgu/fv4MOLF5+pvPnz6NMzCgQAOw==") !important;
+	background-repeat: no-repeat; background-position: 10px center !important;
+}
+
+.cke_toolbar_col {  }
+.cke_toolbar_row { clear: both; display: block; height: auto; width: auto; margin: 0px; float: auto; }
+
+.cke_toolbar { height: 65px; border-right: 1px solid #a6a6a6; padding-right: 4px; margin-right: 4px; }
+.cke_toolbox .cke_toolbar:last-child { border-right-width: 0px !important; margin-right: 0px; }
+.cke_toolgroup { border: 0px; background: none; box-shadow: none; }
+.cke_combo_text { width: 167px !important; }
+.cke_combopanel { width: 195px !important; }
+.cke_combo_off a.cke_combo_button:hover, .cke_combo_off a.cke_combo_button:focus
+{
+	border: 1px solid #a6a6a6;
+	text-decoration: none;
+}
+
+span.cke_toolbar { position: relative; }
+span.cke_toolbar span.cke_voice_label { display: block; position: absolute; top: 55px; font-size: 9px; color: #7b7b7b; height: 0px; width: 100%; text-align: center; }
+a.cke_button_off:hover,
+a.cke_button_off:focus,
+a.cke_button_off:active,
+a.cke_button_disabled:hover,
+a.cke_button_disabled:focus,
+a.cke_button_disabled:active
+{
+	box-shadow: none;
+	text-decoration: none;
+	background-image: none;
+}
+a.cke_button { height: auto; min-height: 18px; 	transform: translateZ(0px); }
+a.cke_button:hover { background-color: #b2b8c8; cursor: pointer; }
+
+a.cke_button::before {
+    /*background: none repeat scroll 0 0 #29c01a;*/
+    bottom: 0;
+    content: "";
+    height: 3px;
+    left: 50%;
+    position: absolute;
+    right: 50%;
+    transition-duration: 0.25s;
+    transition-property: left, right;
+    transition-timing-function: ease-out;
+}
+a.cke_button:hover::before, a.cke_button:focus::before, a.cke_button:active::before
+{
+    left: 0;
+    right: 0;
+}
+
+
+.cke_toolgroup { margin-right: 0px !important; }
+
+
+span.cke_floatingtools span.cke_toolbar { height: auto; padding-right: 4px; margin-right: 4px; }
+span.cke_floatingtools { padding: 3px !important; border: 1px solid #F7CA18 !important; background-color: #fceba9 !important; overflow: visible; }
+span.cke_floatingtools span.cke_toolgroup { margin-bottom: 0px; }
+span.cke_floatingtools span.cke_toolgroup a.cke_combo_button {margin-bottom: 0px; background-color: white; }
+span.cke_floatingtools span.cke_toolbar { border-right-width: 0px !important; margin-right: 0px; padding-right: 0px; }
+span.cke_floatingtools:before
+{
+	width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-top: 10px solid #F7CA18;
+   content: " ";
+   position: absolute;
+   bottom: -10px;
+   left: 50%;
+   margin-left: -10px;
+}
+span.cke_floatingtools:after
+{
+	width: 0; height: 0; border-left: 9px solid transparent; border-right: 9px solid transparent; border-top: 9px solid #fceba9;
+   content: " ";
+   position: absolute;
+   bottom: -9px;
+   left: 50%;
+   margin-left: -9px;
+}
+span.cke_floatingtools span.cke_toolbar span.cke_voice_label { display: none; }
+
+span.cke_toolbox span.cke_toolbar { z-index: 101; background-color: #F3F3F6; }
+
+.cke_top { background: #F3F3F6/*edeff1*/ !important; padding: 0px !important; border-bottom: 1px solid #DDDFE6 !important; }
+.cke_chrome { border: 0px none !important; }
+.cke_toolbar { border-right: 1px solid #edeff1 !important; }
+.cke_bottom { background: #F3F3F6 !important; }
+/* toto ma position relative kvoli inline toolbaru a schovaniu sa za */
+.cke_top span.cke_toolbox { padding: 16px 8px 15px !important; background-color: #F3F3F6; display: block; min-height: 60px; width: 100%; position: relative; z-index: 101; }
+.cke_focus { outline: none; }
+
+span.cke_floatingtools { z-index: 999; }
+
+a.cke_button__aibutton span.cke_button_icon {
+	transform: rotate(186deg);
+}
+a.cke_button__aibutton:hover {
+	background-color: #E3DBFF;
+}
+a.cke_button__aibutton:hover span.cke_button_icon {
+	transform: rotate(200deg);
+    transition: all 0.2s ease-in-out;
 }

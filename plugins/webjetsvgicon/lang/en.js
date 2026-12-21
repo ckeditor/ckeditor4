@@ -1,0 +1,20 @@
+CKEDITOR.plugins.setLang('webjetsvgicon', 'en', {
+    title: 'SVG Icon Properties',
+    buttonLabel: 'Insert SVG Icon',
+    icons: 'Icons',
+    advanced: 'Advanced',
+    iconGroup: 'Icon Group',
+    iconSearch: 'Search Icons',
+    showAll: 'Show All',
+    iconSize: 'Icon Size',
+    iconColor: 'Icon Color',
+    withTextEnd: 'Add spacing for text',
+    customClass: 'Custom CSS Classes',
+    defaultSize: 'Default Size',
+    defaultColor: 'Default Color',
+    loadingIcons: 'Loading icons...',
+    loadError: 'Error loading icons',
+    noIconsFound: 'No icons found matching the current filters.',
+    noIconSelected: 'Please select an icon before proceeding.',
+    deleteConfirm: 'Do you really want to delete this icon?'
+});

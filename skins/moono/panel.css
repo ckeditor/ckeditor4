@@ -70,7 +70,7 @@ panel contents and color panels check menu.css and colorpanel.css.
 .cke_combopanel
 {
     width: 150px;
-    height: 170px;
+    height: 280px;
 }
 
 /* The IFRAME the panel is wrapped into. */
@@ -134,6 +134,8 @@ is its visual representation:
 {
 	margin: 0;
     padding-bottom: 1px;
+	font-family: sans-serif;
+	font-size: 13px;
 }
 
 /* The child of .cke_panel_listItem. These elements contain spans which are
@@ -169,10 +171,8 @@ is its visual representation:
 
 .cke_panel_listItem.cke_selected a
 {
-	border: 1px solid #dedede;
-	background-color: #f2f2f2;
-
-    box-shadow: 0 0 2px rgba(0,0,0,.1) inset;
+	background-color: #F3F3F6;
+	font-weight: bold;
 }
 
 .cke_panel_listItem a:hover,
@@ -217,8 +217,10 @@ is its visual representation:
     box-shadow: 0 1px 0 #fff inset;
 
     background: #cfd1cf;
-    background-image: linear-gradient(to bottom, #f5f5f5, #cfd1cf);
-    filter: progid:DXImageTransform.Microsoft.gradient(gradientType=0, startColorstr='#f5f5f5', endColorstr='#cfd1cf');
+    background-image: linear-gradient(to bottom, #F3F3F6, #cfd1cf);
+
+	font-family: sans-serif;
+	font-size: 13px;
 }
 
 /* The following styles set defaults of the elements used by the Paragraph
